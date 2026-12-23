@@ -1,6 +1,6 @@
 # BookShelf
 
-A full-stack book discovery and favorites application built with React, ASP.NET Core, and Entity Framework Core. Search the external books API, save books to your personal shelf, and keep notes on them.
+A full-stack book discovery and favorites application built with React, ASP.NET Core, and Entity Framework Core. Search for books, save them to your personal shelf, and keep notes on them.
 
 ## Features
 
@@ -19,14 +19,13 @@ A full-stack book discovery and favorites application built with React, ASP.NET 
 | Backend | ASP.NET Core, C# |
 | Data | Entity Framework Core, SQL Server |
 | Authentication | HTTP-only authentication cookies, ASP.NET Core password hashing |
-| Book search | [Books API](http://books-api.lit-projects.com/books/search?query=harry%20potter) |
 
 ## Prerequisites
 
 - .NET 9 SDK
 - Node.js and npm
 - SQL Server or SQL Server Express
-- Network access to the books API and cover image hosts such as `covers.openlibrary.org`
+- Network access to cover image hosts such as `covers.openlibrary.org`
 
 ## Getting started
 
@@ -100,6 +99,6 @@ npm run build
 ## Troubleshooting
 
 - **Database connection fails:** Check SQL Server availability, the connection string, and database permissions.
-- **Search fails:** Check access to `books-api.lit-projects.com` and that the backend is running on the configured port.
+- **Search fails:** Check that the backend is running on the configured port.
 - **Covers do not appear:** Check whether your browser or network filter allows `covers.openlibrary.org`. The UI displays a fallback when an image fails to load.
 - **Port 3000 is busy:** Stop the other process using that port before starting the app.
